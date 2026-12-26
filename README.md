@@ -106,7 +106,7 @@ npm run build
 - `GET/POST /api/shipments`, `GET /api/shipments/lookup/{code}`, `PUT /api/shipments/{id}/update`
 - `POST /api/ai/predict-spoilage` — Spoilage risk score & preventive guidance
 - `GET /api/iot/readings`, `POST /api/iot/simulate` — Simulated IoT sensor stream
-- `GET/POST /api/redistributions`, `PUT /api/redistributions/{id}/status` — NGO & surplus food rescue
+- `GET/POST /api/redistributions`, `PUT /api/redistributions/{id}/status` — NGO & surplus food rescue.
 - `GET /api/payments`, `PUT /api/payments/{id}/settle`, `POST /api/tts`, `POST /api/transcribe`, `GET/PUT/DELETE /api/notifications`, `GET/POST /api/tickets`, `GET /api/weather`
 
 ---
